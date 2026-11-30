@@ -13,7 +13,8 @@ h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;line-height:
 .topbar svg{color:var(--red);width:18px;height:18px;flex:none}
 header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px}
-.logo{display:block}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{height:52px;width:auto}
 .logo b{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:38px;color:var(--red);line-height:1;display:block}
 .logo small{font-weight:700;font-size:12px;letter-spacing:.3em;color:var(--mute);text-transform:uppercase}
 nav{display:flex;align-items:center;gap:26px}
