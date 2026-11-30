@@ -103,3 +103,4 @@ footer .wrap{grid-template-columns:1fr}
 section{padding:56px 0}}
 @media(max-width:480px){.logo b{font-size:32px}.logo small{font-size:10px;letter-spacing:.2em}.hero{padding:60px 0 50px}.btn{padding:14px 22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:480px){.logo{gap:8px}.logo img{height:40px}.logo b{font-size:28px}.logo small{font-size:9px;letter-spacing:.1em;white-space:nowrap}header .wrap{gap:8px}}
